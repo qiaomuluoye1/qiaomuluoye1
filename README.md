@@ -1,16 +1,23 @@
-## Hi there 👋
+### 你好，我是 刘星宇 👋
 
-<!--
-**qiaomuluoye1/qiaomuluoye1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+电气自动化方向在读学生，把 GitHub 当“边学边存”的地方：课程与实训的代码、自己折腾出来的小脚本、看过的开源项目笔记，都往这里放。
 
-Here are some ideas to get you started:
+**在学 / 在做**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Git 与 GitHub 基础流程（提交、分支、Pull Request）
+- 🐍 Python 小脚本：文件批处理、数据整理
+- ⚡ 专业课相关：电工电子实训、PLC（S7-1200）基础
+
+**关注**
+
+- 🤖 AI 工具与 Agent 应用
+- 🛠 开发工具 / 自动化效率工具
+- 🎮 空闲时间打两把 CS2
+
+**这个账号用来干嘛**
+
+- 记录学习过程，留下可回溯的痕迹
+- 存放课程与实训代码
+- 给折腾过的开源项目提 Issue、记笔记
+
+> 刚开始用 GitHub，欢迎指正。
